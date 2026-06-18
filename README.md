@@ -1,4 +1,4 @@
-# Sankar# Hi, I'm Sankar Sarkar
+# Hi, I'm Sankar Sarkar
 
 🌱 Learning programming
 💻 Interested in web development
